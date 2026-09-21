@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project — Olankan Odeyemi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Gloock&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/pp-neue-montreal" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="body page-project">
+  <div class="loading-overlay" id="loader">
+    <div class="logo-loading" aria-hidden="true"></div>
+    <div class="text-loading">Just a moment.</div>
+  </div>
+
+  <header class="section-nav">
+    <div class="nav-bar">
+      <div class="nav-left-wrapper">
+        <a class="logo-block" href="index.html" data-delay="600">
+          <div class="logo-text">
+            <div class="text-logo">Olankan Odeyemi</div>
+            <div class="text-underlogo">Flutter Developer</div>
+          </div>
+        </a>
+      </div>
+      <div class="nav-pill-wrapper">
+        <div class="nav-indicator-glow"></div>
+        <nav class="nav-pill" aria-label="Primary">
+          <a href="index.html" class="nav-toggle work is-active" data-nav="work" data-delay="600">
+            <div class="text-nav-toggle">Work</div>
+          </a>
+          <a href="info.html" class="nav-toggle" data-nav="info" data-delay="600">
+            <div class="text-nav-toggle">Info</div>
+          </a>
+          <div class="nav-indicator-pill"></div>
+        </nav>
+      </div>
+      <div class="nav-right-wrapper">
+        <div class="chip-socials-wrapper">
+          <a class="chip-socials" href="https://www.linkedin.com/in/olankan-odeyemi-6716331b3" target="_blank" rel="noopener">
+            <div class="text-socialnav">LinkedIn</div>
+            <svg class="icon-external" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 12L12 4M6 4h6v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="chip-socials" href="https://drive.google.com/file/d/1yr6gpkYjrLmwgMAwV8nNixqzjjBbyDRZ/view?usp=drive_link" target="_blank" rel="noopener">
+            <div class="text-socialnav">Resume</div>
+            <svg class="icon-external" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 12L12 4M6 4h6v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+        <button class="nav-menu-button" id="menuToggle" type="button" aria-label="Open contact menu">
+          <span class="icon-contact" aria-hidden="true">@</span>
+          <svg class="icon-contact-close" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M7 7l10 10M17 7L7 17" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-popup-menu" id="mobileMenu">
+    <a href="https://www.linkedin.com/in/olankan-odeyemi-6716331b3" target="_blank" rel="noopener" class="popup-menu-item">
+      <div class="text-popup-menu">LinkedIn</div>
+    </a>
+    <a href="https://drive.google.com/file/d/1yr6gpkYjrLmwgMAwV8nNixqzjjBbyDRZ/view?usp=drive_link" target="_blank" rel="noopener" class="popup-menu-item">
+      <div class="text-popup-menu">Resume</div>
+    </a>
+  </div>
+
+  <main id="projectRoot"></main>
+
+  <footer class="section-footer">
+    <div class="container-footer">
+      <div class="footer-top-wrapper">
+        <div class="footer-links-column-wrapper">
+          <div class="footer-links-column">
+            <div class="text-footer-links-overline">MAIN</div>
+            <div class="footer-links-wrapper">
+              <a class="footer-link" href="index.html" data-delay="600"><div class="text-footer-link">Work</div></a>
+              <a class="footer-link" href="info.html" data-delay="600"><div class="text-footer-link">Info</div></a>
+            </div>
+          </div>
+          <div class="footer-links-column">
+            <div class="text-footer-links-overline">CONTACT</div>
+            <div class="footer-links-wrapper">
+              <a class="footer-link" href="https://www.linkedin.com/in/olankan-odeyemi-6716331b3" target="_blank" rel="noopener">
+                <div class="text-footer-link">LinkedIn</div>
+                <svg class="icon-external" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 12L12 4M6 4h6v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="footer-link" href="https://drive.google.com/file/d/1yr6gpkYjrLmwgMAwV8nNixqzjjBbyDRZ/view?usp=drive_link" target="_blank" rel="noopener">
+                <div class="text-footer-link">Resume</div>
+                <svg class="icon-external" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 12L12 4M6 4h6v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom-wrapper">
+        <div class="footer-bottom-left">
+          <div class="text-footer-copyright">© 2026 Olankan Odeyemi. All Rights Reserved.</div>
+          <div class="text-under-copyright">Made with love and Mango Green Teas (50% sugar, less ice).</div>
+        </div>
+        <div class="footer-bottom-right">
+          <div class="text-last-updated">2027 Portfolio Coming Soon 😉</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/projects.js"></script>
+  <script src="project.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
