@@ -1,71 +1,65 @@
+// Mirrors the CV (Olankan_Odeyemi_CV.pdf): same roles, dates, order and figures.
 window.PORTFOLIO_SELECTED_EXPERIENCE = [
+  {
+    company: 'OneFlare Technologies',
+    role: 'Software Engineer',
+    dates: "04/'25 – Present | Remote",
+    summary:
+      'Joined as a contractor; now full-time. Built Platera in React and Flutter, a restaurant and in-store POS platform with table service, thermal printing, Socket.IO sync across terminals, and inventory and staff management. Live on the web across 12 venues, with mobile apps awaiting store release.',
+    linkUrl: 'https://app.plateraapp.com',
+    linkLabel: 'View Platera',
+  },
   {
     company: 'Tradefaire',
     role: 'Founder & Lead Mobile Engineer',
-    dates: "2025 – Present | Lagos, Nigeria",
+    dates: "06/'25 – Present | Lagos, Nigeria",
     summary:
-      'Built Tradefaire, a Nigerian multi-vendor marketplace, in Flutter with a Supabase backend: discovery, escrow checkout, seller KYC, and Paystack wallet funding. Sole engineering lead on storefronts, orders, payments, and seller tools.',
-    linkUrl: 'https://tradefaire.app',
+      'Founded and built a social commerce marketplace in Flutter and Supabase, live in beta on Google Play, the App Store, and the web. Shipped multi-vendor storefronts, seller KYC, inventory, order management, escrow checkout, and Paystack wallet funding, and cut web app load times by 35%. I own product, UX, and engineering decisions and lead a team of four.',
+    linkUrl: 'https://shop.tradefaire.app',
     linkLabel: 'View Tradefaire',
   },
   {
-    company: 'Neospend',
+    company: 'Independent Contractor',
+    role: 'Freelance Flutter Engineer',
+    dates: "02/'24 – 11/'26 | Remote",
+    summary:
+      'Contract builds for clients in the US, Canada, and Nigeria.<br><br>' +
+      '<strong>fplaces, Canada (Jun – Nov 2026):</strong> an indoor AR navigation PWA (TypeScript, Mappedin JS, 8th Wall, Three.js) for large venues, combining 2D map navigation with camera-based AR directions, a venue-scoped live feed, and venue tools for QR entry points, map management, and crowd-flow insights.<br><br>' +
+      '<strong>Echo (Nov 2025 – Jun 2026):</strong> voice, text, and SMS translation, with a team of three, for a pre-release AI app covering major African languages, including a system-wide Android translation overlay.<br><br>' +
+      '<strong>SingleEye Technologies (Dec 2025 – Apr 2026):</strong> a Flutter accountability app with Android and iOS native bridges for background activity capture, local caching, and partner reports.<br><br>' +
+      '<strong>Dreacot Digital (Aug – Nov 2025):</strong> Dreacot Delivery (courier booking, live tracking, Paystack payments) and Garm Island (guest cart, Paystack checkout, order tracking).<br><br>' +
+      '<strong>Product Square, Texas (Feb – Aug 2024):</strong> Flutter features for a microfinance platform (onboarding, invoicing, loans, payments, reporting) with Riverpod and Firebase.',
+  },
+  {
+    company: 'Neospend Technologies',
     role: 'Lead Flutter Mobile Engineer',
     dates: "04/'25 – 01/'26 | Ontario, Canada (Remote)",
     summary:
-      'Built the Flutter client for Neospend, a personal finance app with Plaid bank linking, budgets, bills, and App Store / Play Billing, including in-app purchase flows for Android and iOS.',
-  },
-  {
-    company: 'Memscribe',
-    role: 'Lead Mobile Engineer',
-    dates: "10/'23 – 04/'25 | Lagos, Nigeria",
-    summary:
-      'Led Flutter work on Memberpod (community membership, attendance, and events), Autofixr (on-demand mechanic marketplace), and EventPadi (ticketing, RSVPs, QR check-in, including offline check-in).',
-  },
-  {
-    company: 'OneFlare Tech',
-    role: 'Mobile Engineer (Contract)',
-    dates: '2025 – 2026',
-    summary:
-      'Built Zentro, a restaurant POS with table service, thermal printing, and Socket.IO sync across terminals. Built Platera Commerce, the merchant app for in-store POS, inventory, staff, and online storefronts, on a clean-architecture Flutter client.',
+      'Sole frontend developer, owning the Flutter client for Android and iOS: Plaid bank linking, budgets, bills, spending insights, and the Neo AI transaction-query UI. Implemented subscription billing across platforms, including plan changes, Android proration, and StoreKit account tokens, lifting paid conversion by 18%. Set up Firebase Cloud Messaging and Crashlytics, holding a 99.5% crash-free rate.',
   },
 ];
 
 window.PORTFOLIO_ADDITIONAL_EXPERIENCE = [
   {
-    company: 'SingleEye',
-    role: 'Mobile Engineer (Contract)',
-    dates: "12/'25 – 04/'26 | Lagos, Nigeria",
+    company: 'Memscribe Technologies',
+    role: 'Lead Mobile Engineer',
+    dates: "10/'23 – 04/'25 | Lagos, Nigeria",
     summary:
-      'Shipped an accountability app in Flutter, including Android and iOS native bridges for background activity capture, local caching, and partner reports.',
+      'Led Flutter development of Memberpod, a membership platform for community admins covering attendance, communications, and events. Contributed to Autofixr (mechanic booking, launched publicly in December 2024 with national press coverage) and EventPadi (ticketing, RSVPs, QR and offline check-in).',
   },
   {
-    company: 'Product Square',
-    role: 'Senior Flutter Developer (Contract)',
-    dates: "02/'24 – 08/'24 | Texas, United States (Remote)",
-    summary:
-      'Built Flutter features for a microfinance product covering onboarding, invoicing, loan management, payments, and reporting, against backend APIs.',
-  },
-  {
-    company: 'Kuadratik',
-    role: 'Flutter Mobile Engineer (Contract)',
+    company: 'Kuadratik Technologies',
+    role: 'Flutter Mobile Engineer',
     dates: "09/'23 – 03/'24 | Ontario, Canada (Remote)",
     summary:
-      'Worked with a four-developer team on an EdTech platform used by 20+ schools, including attendance tracking and school transportation routing.',
+      'Part of a four-developer team on an EdTech platform used by 20+ schools. Built attendance tracking and digitized school workflows, saving 10 hours of admin work per school each week, and contributed to transport routing.',
   },
   {
-    company: 'Dreacot Digital',
-    role: 'Mobile Engineer (Contract)',
-    dates: "2023 · 2025 | Lagos, Nigeria",
-    summary:
-      'Worked on Dreacot Delivery (courier booking, live tracking, Paystack) and Garm Island (fashion e-commerce: guest cart, Paystack checkout, and order tracking).',
-  },
-  {
-    company: 'DevEngine',
-    role: 'Mobile Engineering Intern',
+    company: 'DevEngine Technologies',
+    role: 'Flutter Mobile Engineer',
     dates: "01/'21 – 10/'23 | Lagos, Nigeria",
     summary:
-      'Internship from January 2021. Built Flutter apps for education and business clients, taking features from brief through release.',
+      'Began as an intern in January 2021 and was promoted in 2023. Built 8 Flutter apps for education and business clients, from brief through release.',
   },
 ];
 

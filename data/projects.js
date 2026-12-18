@@ -71,7 +71,7 @@ window.PORTFOLIO_PROJECTS = [
     cardDescription: 'A Nigerian multi-vendor marketplace with escrow checkout, KYC, and seller tools.',
     colorClass: 'tradefaire',
     moreInfo:
-      'Tradefaire is a Nigeria-focused multi-vendor social commerce marketplace. It extends a physical trade fair into a digital product with KYC-verified sellers, escrow until delivery, tracked logistics, wholesale-capable listings, and seller analytics. Built end-to-end in Flutter with a Supabase backend and a public waitlist site.',
+      'Tradefaire is a Nigeria-focused multi-vendor social commerce marketplace. It extends a physical trade fair into a digital product with KYC-verified sellers, escrow until delivery, tracked logistics, wholesale-capable listings, and seller analytics. Built in Flutter with a Supabase backend, and live in beta on Google Play, the App Store, and the web at shop.tradefaire.app.',
     technology:
       'Flutter, Dart, Riverpod, go_router, Supabase, Firebase, Paystack, Dio, Clean Architecture',
     keyFeatures: [
@@ -82,11 +82,12 @@ window.PORTFOLIO_PROJECTS = [
       'Product stories, communities, boards, and push notifications.',
     ],
     roles: [
-      'Built the Flutter marketplace end-to-end: discovery, PDP, cart, checkout, wallet, and seller tools.',
+      'Led a team of four building the Flutter marketplace: discovery, PDP, cart, checkout, wallet, and seller tools.',
+      'Cut load times on the Tradefaire web app by 35%.',
       'Designed clean-architecture feature modules on Supabase Auth, PostgREST, Storage, and Edge Functions.',
       'Implemented escrow-backed orders, KYC verification, logistics, disputes, and Paystack wallet funding.',
       'Added catalog import from Bumpa, Instagram, WhatsApp, and Meta Catalog, plus seller analytics.',
-      'Shipped the marketing waitlist site, product OG pages, and deep-link association files at tradefaire.app.',
+      'Shipped the marketing site, product OG pages, and deep-link association files at tradefaire.app.',
     ],
     images: [
       'assets/images/tradefaire/tradefaire1.webp',
@@ -130,12 +131,12 @@ window.PORTFOLIO_PROJECTS = [
 {
     id: 'zentro',
     name: 'Zentro',
-    company: "OneFlare Tech '25",
-    cardCompany: "OneFlare Tech, '25",
-    cardDescription: 'A restaurant POS for table service, kitchen printing, and live multi-terminal order sync.',
+    company: "OneFlare Technologies '25",
+    cardCompany: "OneFlare Technologies, '25",
+    cardDescription: 'Platera\'s restaurant POS for table service, kitchen printing, and live multi-terminal order sync.',
     colorClass: 'zentro',
     moreInfo:
-      "Zentro is the mobile restaurant POS for OneFlare Tech's Platera platform. Floor staff take table and walk-in orders, settle bills, print kitchen dockets and receipts, manage reservations and customers, and stay in sync across terminals over REST and Socket.IO.",
+      "Zentro is the mobile restaurant POS for OneFlare Technologies' Platera platform. Floor staff take table and walk-in orders, settle bills, print kitchen dockets and receipts, manage reservations and customers, and stay in sync across terminals over REST and Socket.IO.",
     technology:
       'Flutter, Dart, Riverpod, GetIt, go_router, Dio, Drift, Socket.IO, Flutter Secure Storage, Thermal Printing',
     keyFeatures: [
@@ -162,8 +163,8 @@ window.PORTFOLIO_PROJECTS = [
 {
     id: 'platera',
     name: 'Platera Commerce',
-    company: "OneFlare Tech '26",
-    cardCompany: "OneFlare Tech, '26",
+    company: "OneFlare Technologies '26",
+    cardCompany: "OneFlare Technologies, '26",
     cardDescription: 'A merchant operations app for in-store POS, inventory, staff, and online storefronts.',
     colorClass: 'platera',
     moreInfo:
@@ -230,7 +231,7 @@ window.PORTFOLIO_PROJECTS = [
     cardDescription: 'A community membership platform for member management, attendance, events, and engagement.',
     colorClass: 'memberpod',
     moreInfo:
-      "Memberpod is Membscribe's community membership platform. Organizations manage members, attendance, events, and roles, while members stay connected through chat, announcements, reminders, and follow-up workflows designed to improve retention.",
+      "Memberpod is Memscribe's community membership platform. Organizations manage members, attendance, events, and roles, while members stay connected through chat, announcements, reminders, and follow-up workflows designed to improve retention.",
     technology: 'Flutter, Dart, Firebase, SharedPreferences, Cloud Firestore, GetX',
     keyFeatures: [
       'Member registration, roles, and community groups.',
@@ -285,8 +286,8 @@ window.PORTFOLIO_PROJECTS = [
 {
     id: 'dreacot',
     name: 'Dreacot Delivery',
-    company: "Dreacot Digital Limited '23",
-    cardCompany: "Dreacot Digital, '23",
+    company: "Dreacot Digital Limited '25",
+    cardCompany: "Dreacot Digital, '25",
     cardDescription: 'A last-mile delivery platform for courier bookings, meal ordering, live tracking, and rider dispatch.',
     colorClass: 'dreacot',
     moreInfo:
@@ -316,8 +317,8 @@ window.PORTFOLIO_PROJECTS = [
 {
     id: 'singleeye',
     name: 'Singleeye',
-    company: "SingleEye Technologies '24",
-    cardCompany: "SingleEye Technologies, '24",
+    company: "SingleEye Technologies '25",
+    cardCompany: "SingleEye Technologies, '25",
     cardDescription: 'An accountability app that reports device activity to trusted partners through privacy-aware monitoring.',
     colorClass: 'singleeye',
     moreInfo:
@@ -347,7 +348,7 @@ window.PORTFOLIO_PROJECTS = [
 {
     id: 'proxie',
     name: 'Proxie',
-    company: "Proxie — company pending verification '25",
+    company: "Proxie '25",
     cardCompany: "Proxie, '25",
     cardDescription: 'A two-sided local services marketplace for hiring help and onboarding verified gig seekers.',
     colorClass: 'proxie',
@@ -378,8 +379,8 @@ window.PORTFOLIO_PROJECTS = [
 {
     id: 'fplaces',
     name: 'Fplaces',
-    company: "Independent project — company pending verification '26",
-    cardCompany: "Independent, '26",
+    company: "fplaces, Canada '26",
+    cardCompany: "fplaces, '26",
     cardDescription: 'An indoor wayfinding PWA with 3D maps, turn-by-turn routing, and optional AR guidance.',
     colorClass: 'fplaces',
     moreInfo:
