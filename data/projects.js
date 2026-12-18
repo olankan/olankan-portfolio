@@ -129,46 +129,14 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
 {
-    id: 'zentro',
-    name: 'Zentro',
+    id: 'platera',
+    name: 'Platera',
     company: "OneFlare Technologies '25",
     cardCompany: "OneFlare Technologies, '25",
-    cardDescription: 'Platera\'s restaurant POS for table service, kitchen printing, and live multi-terminal order sync.',
-    colorClass: 'zentro',
-    moreInfo:
-      "Zentro is the mobile restaurant POS for OneFlare Technologies' Platera platform. Floor staff take table and walk-in orders, settle bills, print kitchen dockets and receipts, manage reservations and customers, and stay in sync across terminals over REST and Socket.IO.",
-    technology:
-      'Flutter, Dart, Riverpod, GetIt, go_router, Dio, Drift, Socket.IO, Flutter Secure Storage, Thermal Printing',
-    keyFeatures: [
-      'Table-grid POS with occupancy status and walk-in / single-sale mode.',
-      'Cart operations: notes, quantity changes, split items, voids, and customer assignment.',
-      'Split payments across cash, card, wallet, transfer, and related methods.',
-      'Thermal receipt and kitchen-docket printing with BLE/network discovery.',
-      'Realtime Socket.IO sync for tables, carts, sales, and reservations.',
-    ],
-    roles: [
-      'Built the table and walk-in POS flows, including cart operations, voids, notes, and table transfers.',
-      'Implemented Bluetooth and network thermal printing with persistent printer mapping and job queues.',
-      'Designed split payments, discounts, and bill settlement against restaurant payment methods.',
-      'Integrated REST APIs, JWT staff/department auth, and Socket.IO sync for multi-device operations.',
-      'Added reservations, customer wallet tooling, and void-history reporting for operational audit.',
-    ],
-    images: [
-      'assets/images/zentro/zentro1.webp',
-      'assets/images/zentro/zentro2.webp',
-      'assets/images/zentro/zentro3.webp',
-      'assets/images/zentro/zentro4.webp',
-    ],
-  },
-{
-    id: 'platera',
-    name: 'Platera Commerce',
-    company: "OneFlare Technologies '26",
-    cardCompany: "OneFlare Technologies, '26",
-    cardDescription: 'A merchant operations app for in-store POS, inventory, staff, and online storefronts.',
+    cardDescription: 'A restaurant and in-store POS platform for table service, kitchen printing, inventory, staff, and online storefronts.',
     colorClass: 'platera',
     moreInfo:
-      "Platera Commerce is the merchant app for OneFlare's restaurant platform. Operators run in-store sales, manage inventory and staff across branches, and launch an online storefront from the same Flutter client used by Nigerian food businesses.",
+      "Platera is OneFlare Technologies' restaurant and in-store POS platform, built in React and Flutter and live on the web across 12 venues. Floor staff take table and walk-in orders, print kitchen dockets and receipts, and stay in sync across terminals over Socket.IO, while operators manage inventory and staff across branches and launch an online storefront.",
     technology:
       'Flutter, Dart, Riverpod, go_router, Dio, Flutter Secure Storage, ScreenUtil, Clean Architecture',
     keyFeatures: [
@@ -181,6 +149,8 @@ window.PORTFOLIO_PROJECTS = [
     roles: [
       'Architected a feature-first clean architecture client with 120+ use cases against the OneFlare REST API.',
       'Implemented table and single-sale POS checkout, auth session lifecycle, and JWT route guards.',
+      'Implemented Bluetooth and network thermal printing with persistent printer mapping and job queues.',
+      'Integrated Socket.IO sync for tables, carts, sales, and reservations across terminals.',
       'Built online storefront setup, launch, and accept/reject order flows for store.platera.com.',
       'Delivered multi-branch switching, RBAC staff onboarding, PIN login, and a shared design system.',
       'Added unit and integration coverage around the API client, auth, and feature remotes.',
