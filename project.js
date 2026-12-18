@@ -201,31 +201,50 @@
   const dotsEl = root.querySelector('[data-dots]');
   if (carouselEl && dotsEl && project.images.length > 1) {
     dotsEl.innerHTML = project.images
-      .map((_, i) => '<button type="button" class="project-dot' + (i === 0 ? ' is-active' : '') + '" data-index="' + i + '"></button>')
+      .map((_, i) => '<button type="button" class="project-dot' + (i === 0 ? ' is-active' : '') + '" data-index="' + i + '" aria-label="Show screenshot ' + (i + 1) + '" aria-pressed="' + (i === 0) + '"></button>')
       .join('');
 
     let page = 0;
+    let interacted = false;
     const frames = Array.from(carouselEl.children);
+
+    function updateDots() {
+      dotsEl.querySelectorAll('.project-dot').forEach((dot, i) => {
+        dot.classList.toggle('is-active', i === page);
+        dot.setAttribute('aria-pressed', String(i === page));
+      });
+    }
 
     function goTo(next) {
       page = (next + frames.length) % frames.length;
       carouselEl.scrollTo({
-        left: frames[page].offsetLeft - (carouselEl.clientWidth - frames[page].clientWidth) / 2,
-        behavior: 'smooth',
+        left: carouselEl.scrollLeft + frames[page].getBoundingClientRect().left - carouselEl.getBoundingClientRect().left - (carouselEl.clientWidth - frames[page].clientWidth) / 2,
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
       });
-      dotsEl.querySelectorAll('.project-dot').forEach((dot, i) => {
-        dot.classList.toggle('is-active', i === page);
-      });
+      updateDots();
     }
+
+    carouselEl.addEventListener('pointerdown', () => { interacted = true; }, { passive: true });
+    carouselEl.addEventListener('scroll', () => {
+      const center = carouselEl.getBoundingClientRect().left + carouselEl.clientWidth / 2;
+      let nearest = Infinity;
+      frames.forEach((frame, i) => {
+        const rect = frame.getBoundingClientRect();
+        const distance = Math.abs(rect.left + rect.width / 2 - center);
+        if (distance < nearest) { nearest = distance; page = i; }
+      });
+      updateDots();
+    }, { passive: true });
 
     dotsEl.addEventListener('click', (event) => {
       const button = event.target.closest('[data-index]');
       if (!button) return;
+      interacted = true;
       goTo(Number(button.dataset.index));
     });
 
     window.setInterval(() => {
-      if (window.matchMedia('(max-width: 899px)').matches) {
+      if (!interacted && !document.hidden && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.matchMedia('(max-width: 899px)').matches) {
         goTo(page + 1);
       }
     }, 3000);
