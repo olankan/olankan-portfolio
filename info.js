@@ -117,6 +117,7 @@
   }
 
   function renderExperience() {
+    renderExperienceList("[data-case-studies]", window.PORTFOLIO_CASE_STUDIES || []);
     renderExperienceList(
       "[data-selected-experience]",
       window.PORTFOLIO_SELECTED_EXPERIENCE
