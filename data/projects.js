@@ -163,6 +163,39 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
 {
+    id: 'echo',
+    name: 'Echo',
+    company: "Echo '25",
+    cardCompany: "Echo, '25",
+    cardDescription: 'An AI translation app for voice, text, and SMS across major African languages.',
+    colorClass: 'echo',
+    timelineLead: 'Pre-release',
+    timelineStatus: 'Built Nov 2025 – Jun 2026',
+    moreInfo:
+      'Echo is a pre-release AI translation app for real conversations across major African languages, including Swahili and Kinyarwanda. People pick two languages, hold to speak, and Echo translates their voice; text and SMS translation and a system-wide Android overlay bring translation into other apps.',
+    technology:
+      'Flutter, Dart, Kotlin, Riverpod, GetIt, go_router, Dio, Flutter Secure Storage, Local Auth',
+    keyFeatures: [
+      'Voice translation: hold to record, then get the translation back.',
+      'Text and SMS translation between any two chosen languages.',
+      'System-wide Android translation overlay that works over other apps.',
+      'Language pairs including English, Swahili, and Kinyarwanda, with a swappable direction.',
+      'Onboarding, identity verification, translation history, and favourites.',
+    ],
+    roles: [
+      'Built voice, text, and SMS translation with a team of three.',
+      'Built the system-wide Android translation overlay.',
+      'Implemented language-pair selection and the hold-to-record voice translation flow.',
+      'Built onboarding, authentication, and identity-verification flows on Riverpod, go_router, and Dio.',
+    ],
+    images: [
+      'assets/images/echo/echo1.webp',
+      'assets/images/echo/echo2.webp',
+      'assets/images/echo/echo3.webp',
+      'assets/images/echo/echo4.webp',
+    ],
+  },
+{
     id: 'eventpadi',
     name: 'EventPadi',
     company: "Memscribe Technologies '24",
