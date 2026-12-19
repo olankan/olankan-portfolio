@@ -4,7 +4,7 @@
   if (!list || !projects.length) return;
 
   list.innerHTML = projects.map((project) => (
-    '<article class="project-card-outline">' +
+    '<article class="project-card-outline theme-' + project.colorClass + '">' +
       '<div class="glare-item-top outer-edge"></div>' +
       '<a class="project-card" href="project.html?id=' + project.id + '" data-delay="800">' +
         '<div class="glare-item-top inner-edge"></div>' +
