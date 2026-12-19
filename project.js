@@ -75,7 +75,7 @@
       '<div class="section-next-project">' +
         '<div class="container-next-project">' +
           '<div class="text-projectpage-heading next-project">Next project:</div>' +
-          '<article class="project-card-outline">' +
+          '<article class="project-card-outline theme-' + escapeHtml(nextProject.colorClass) + '">' +
             '<div class="glare-item-top outer-edge"></div>' +
             '<a class="project-card" href="project.html?id=' + nextProject.id + '" data-delay="800">' +
               '<div class="glare-item-top inner-edge"></div>' +
@@ -100,6 +100,7 @@
     )
     : '';
 
+  document.body.classList.add('project-themed', 'theme-' + project.colorClass);
   root.innerHTML =
     '<div class="section-back">' +
       '<a class="button-project-back" href="index.html" data-delay="600">' +
