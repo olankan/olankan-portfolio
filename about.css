@@ -434,3 +434,20 @@
     padding-right: 16px;
   }
 }
+
+/* First screen: intro at the top, figures resting at the bottom of the viewport */
+.about-hero-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 48px;
+  min-height: calc(100vh - 252px);
+  min-height: calc(100svh - 252px);
+}
+
+@media screen and (max-width: 767px) {
+  .about-hero-top {
+    min-height: calc(100vh - 184px);
+    min-height: calc(100svh - 184px);
+  }
+}
