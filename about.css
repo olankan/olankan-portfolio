@@ -390,3 +390,8 @@
   }
 }
 
+
+/* Info articles use h2 for structure but keep the emphasis look */
+h2.text-body-info-emphasis {
+  margin-top: 0;
+}
