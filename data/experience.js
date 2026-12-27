@@ -98,7 +98,7 @@ window.PORTFOLIO_ROLES = [
   { company: 'OneFlare Technologies', role: 'Software Engineer', dates: '2025 – Present', line: 'Built Platera, a restaurant POS with real-time sync across terminals.' },
   { company: 'Tradefaire', role: 'Founder & Lead Mobile Engineer', dates: '2025 – Present', line: 'Social commerce marketplace in Flutter and Supabase, in beta on both stores and the web.' },
   { company: 'Neospend Technologies', role: 'Lead Flutter Mobile Engineer', dates: '2025 – 2026', line: 'Sole frontend engineer on a personal finance app.' },
-  { company: 'Independent Contractor', role: 'Freelance Engineer', dates: '2024 – 2026', line: 'AR navigation, translation, delivery, and fintech builds for clients in the US, Canada, and Nigeria.' },
+  { company: 'Independent Contractor', role: 'Freelance Engineer', dates: '2024 – 2026', line: 'AR navigation, translation, delivery, and fintech builds for clients in several countries.' },
   { company: 'Memscribe Technologies', role: 'Lead Mobile Engineer', dates: '2023 – 2025', line: 'Led Flutter development of Memberpod.' },
   { company: 'Kuadratik Technologies', role: 'Flutter Mobile Engineer', dates: '2023 – 2024', line: 'EdTech platform used by 20+ schools.' },
   { company: 'DevEngine Technologies', role: 'Flutter Mobile Engineer', dates: '2021 – 2023', line: 'Intern to engineer; 8 client apps shipped.' },
