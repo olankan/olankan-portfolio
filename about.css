@@ -61,8 +61,7 @@
 .about-cards,
 .contact-links,
 .contact-facts,
-.about-chips,
-.about-timeline {
+.about-chips {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -122,14 +121,6 @@
   line-height: 140%;
 }
 
-/* Section intro */
-.about-section-intro {
-  margin: -24px 0 0;
-  color: #f2f2f299;
-  font-size: 16px;
-  line-height: 150%;
-}
-
 /* Cards */
 .about-cards {
   display: grid;
@@ -144,8 +135,7 @@
   padding: 26px 24px;
 }
 
-.about-card p,
-.about-step-body p {
+.about-card p {
   margin: 0;
   color: #f2f2f299;
   font-size: 15px;
@@ -153,8 +143,7 @@
   line-height: 155%;
 }
 
-.about-card-title,
-.about-step-title {
+.about-card-title {
   margin: 0;
   font-size: 20px;
   font-weight: 500;
@@ -162,80 +151,58 @@
   line-height: 130%;
 }
 
-.about-card.has-media img {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  margin-bottom: 8px;
-  border-radius: 10px;
-  border: 1px solid #f2f2f21a;
-}
-
-/* Career journey */
-.about-timeline {
-  position: relative;
+/* Experience */
+.about-roles {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 32px;
-  padding-left: 28px;
 }
 
-.about-timeline::before {
-  content: "";
-  position: absolute;
-  left: 4px;
-  top: 6px;
-  bottom: 6px;
-  width: 1px;
-  background: linear-gradient(to bottom, #f2f2f266, #f2f2f20d);
-}
-
-.about-step {
-  position: relative;
+.about-role {
   display: grid;
-  grid-template-columns: 120px minmax(0, 1fr);
-  gap: 24px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  grid-template-areas: "head line" "title line";
+  column-gap: 32px;
+  row-gap: 4px;
+  padding: 22px 0;
+  border-top: 1px solid #f2f2f21a;
 }
 
-.about-step::before {
-  content: "";
-  position: absolute;
-  left: -28px;
-  top: 7px;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--on-background);
-  box-shadow: 0 0 16px #fff;
+.about-role:last-child {
+  border-bottom: 1px solid #f2f2f21a;
 }
 
-.about-step-year {
-  color: #f2f2f266;
-  font-size: 15px;
-  font-weight: 500;
-  letter-spacing: 0.4px;
-  line-height: 24px;
-}
-
-.about-step-body {
+.about-role-head {
+  grid-area: head;
   display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-/* Toolkit */
-.about-skills {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px 32px;
-}
-
-.about-skill-group {
-  display: flex;
-  flex-direction: column;
+  align-items: baseline;
+  justify-content: space-between;
   gap: 12px;
 }
 
+.about-role-dates,
+.about-role-title {
+  color: #f2f2f266;
+  font-size: 14px;
+  line-height: 150%;
+}
+
+.about-role-title {
+  grid-area: title;
+}
+
+.about-role p {
+  grid-area: line;
+  margin: 0;
+  color: #f2f2f299;
+  font-size: 15px;
+  letter-spacing: 0.3px;
+  line-height: 155%;
+}
+
+/* Toolkit */
 .about-chips {
   display: flex;
   flex-wrap: wrap;
@@ -250,10 +217,6 @@
   color: #f2f2f2d9;
   font-size: 14px;
   line-height: 18px;
-}
-
-.about-outside {
-  margin-top: 96px;
 }
 
 /* Contact */
@@ -407,7 +370,6 @@
   }
 
   .about-cards,
-  .about-skills,
   .contact-facts,
   .contact-card {
     grid-template-columns: minmax(0, 1fr);
@@ -417,9 +379,9 @@
     font-size: 30px;
   }
 
-  .about-step {
+  .about-role {
     grid-template-columns: minmax(0, 1fr);
-    gap: 4px;
+    grid-template-areas: "head" "title" "line";
   }
 
   .contact-links {
@@ -443,10 +405,6 @@
   .section-contact {
     padding: 80px 16px 96px;
     align-items: stretch;
-  }
-
-  .about-outside {
-    margin-top: 48px;
   }
 }
 

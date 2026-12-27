@@ -118,14 +118,6 @@
 
   function renderExperience() {
     renderExperienceList("[data-case-studies]", window.PORTFOLIO_CASE_STUDIES || []);
-    renderExperienceList(
-      "[data-selected-experience]",
-      window.PORTFOLIO_SELECTED_EXPERIENCE
-    );
-    renderExperienceList(
-      "[data-additional-experience]",
-      window.PORTFOLIO_ADDITIONAL_EXPERIENCE
-    );
   }
 
   function esc(value) {
@@ -134,19 +126,20 @@
     });
   }
 
-  function renderJourney() {
-    const root = document.querySelector("[data-journey]");
-    const items = window.PORTFOLIO_JOURNEY || [];
+  function renderRoles() {
+    const root = document.querySelector("[data-roles]");
+    const items = window.PORTFOLIO_ROLES || [];
     if (!root || !items.length) return;
     root.innerHTML = items
-      .map(function (item) {
+      .map(function (r) {
         return (
-          '<li class="about-step">' +
-            '<span class="about-step-year">' + esc(item.year) + "</span>" +
-            '<div class="about-step-body">' +
-              '<h3 class="about-step-title">' + esc(item.title) + "</h3>" +
-              "<p>" + esc(item.text) + "</p>" +
+          '<li class="about-role">' +
+            '<div class="about-role-head">' +
+              '<h3 class="about-card-title">' + esc(r.company) + "</h3>" +
+              '<span class="about-role-dates">' + esc(r.dates) + "</span>" +
             "</div>" +
+            '<span class="about-role-title">' + esc(r.role) + "</span>" +
+            "<p>" + esc(r.line) + "</p>" +
           "</li>"
         );
       })
@@ -155,20 +148,9 @@
 
   function renderSkills() {
     const root = document.querySelector("[data-skills]");
-    const groups = window.PORTFOLIO_SKILLS || [];
-    if (!root || !groups.length) return;
-    root.innerHTML = groups
-      .map(function (g) {
-        return (
-          '<div class="about-skill-group">' +
-            '<span class="contact-label">' + esc(g.group) + "</span>" +
-            '<ul class="about-chips">' +
-              g.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") +
-            "</ul>" +
-          "</div>"
-        );
-      })
-      .join("");
+    const items = window.PORTFOLIO_SKILLS || [];
+    if (!root || !items.length) return;
+    root.innerHTML = items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("");
   }
 
   function setupCopyEmail() {
@@ -192,7 +174,7 @@
 
   applyInfoLayout();
   renderExperience();
-  renderJourney();
+  renderRoles();
   renderSkills();
   setupCopyEmail();
   window.addEventListener("resize", applyInfoLayout);
