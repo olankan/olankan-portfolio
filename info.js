@@ -128,7 +128,72 @@
     );
   }
 
+  function esc(value) {
+    return String(value).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function renderJourney() {
+    const root = document.querySelector("[data-journey]");
+    const items = window.PORTFOLIO_JOURNEY || [];
+    if (!root || !items.length) return;
+    root.innerHTML = items
+      .map(function (item) {
+        return (
+          '<li class="about-step">' +
+            '<span class="about-step-year">' + esc(item.year) + "</span>" +
+            '<div class="about-step-body">' +
+              '<h3 class="about-step-title">' + esc(item.title) + "</h3>" +
+              "<p>" + esc(item.text) + "</p>" +
+            "</div>" +
+          "</li>"
+        );
+      })
+      .join("");
+  }
+
+  function renderSkills() {
+    const root = document.querySelector("[data-skills]");
+    const groups = window.PORTFOLIO_SKILLS || [];
+    if (!root || !groups.length) return;
+    root.innerHTML = groups
+      .map(function (g) {
+        return (
+          '<div class="about-skill-group">' +
+            '<span class="contact-label">' + esc(g.group) + "</span>" +
+            '<ul class="about-chips">' +
+              g.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") +
+            "</ul>" +
+          "</div>"
+        );
+      })
+      .join("");
+  }
+
+  function setupCopyEmail() {
+    const button = document.getElementById("copyEmail");
+    const status = document.getElementById("copyStatus");
+    if (!button) return;
+    button.addEventListener("click", function () {
+      const email = button.dataset.email;
+      const done = function (ok) {
+        if (status) status.textContent = ok ? "Copied. Paste it into your email app." : email;
+        button.textContent = ok ? "Copied" : "Copy address";
+        window.setTimeout(function () { button.textContent = "Copy address"; }, 2400);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(function () { done(true); }, function () { done(false); });
+      } else {
+        done(false);
+      }
+    });
+  }
+
   applyInfoLayout();
   renderExperience();
+  renderJourney();
+  renderSkills();
+  setupCopyEmail();
   window.addEventListener("resize", applyInfoLayout);
 })();

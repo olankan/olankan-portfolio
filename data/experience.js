@@ -67,6 +67,26 @@ window.PORTFOLIO_ADDITIONAL_EXPERIENCE = [
 // Facts only from the CV and project pages; no figures that aren't on the CV.
 window.PORTFOLIO_CASE_STUDIES = [
   {
+    company: 'Launching on the web when the stores said wait',
+    role: 'Tradefaire · Founder & Lead Engineer',
+    dates: "2026 | Flutter, Supabase, Paystack",
+    summary:
+      '<strong>Problem:</strong> we had a public, in-person seller drive planned at local markets and trade fairs, and the app store review for our update had not cleared in time.<br><br>' +
+      '<strong>What I did:</strong> instead of postponing, I had the team bring every native feature to the web app, from storefronts to checkout and wallet funding, so sellers could sign up in the browser on the day.<br><br>' +
+      '<strong>Result:</strong> the outreach went ahead and about 50 sellers joined in person.',
+    linkUrl: 'project.html?id=tradefaire',
+    linkLabel: 'Read the Tradefaire project',
+  },
+  {
+    company: 'An architecture a small team can grow into',
+    role: 'Tradefaire · Founder & Lead Engineer',
+    dates: "2025 – Present | Flutter, Riverpod, Supabase",
+    summary:
+      '<strong>Problem:</strong> a multi-vendor marketplace with escrow, seller KYC, inventory, and orders gets tangled fast when several people build it at once.<br><br>' +
+      '<strong>What I did:</strong> split the app into feature areas, each with its own Riverpod providers, kept UI separate from domain logic, and put unit tests on the core modules.<br><br>' +
+      '<strong>Result:</strong> the marketplace runs on Android, iOS, and the web, and I cut load times on the web app by 35%.',
+  },
+  {
     company: 'Subscription billing across both stores',
     role: 'Neospend · Lead Flutter Mobile Engineer',
     dates: "2025 | Flutter, Google Play Billing, StoreKit",
@@ -100,3 +120,25 @@ window.PORTFOLIO_CASE_STUDIES = [
 window.PORTFOLIO_EXPERIENCE = window.PORTFOLIO_SELECTED_EXPERIENCE.concat(
   window.PORTFOLIO_ADDITIONAL_EXPERIENCE
 );
+
+// Milestones for the career journey on the info page.
+window.PORTFOLIO_JOURNEY = [
+  { year: 'At 18', title: 'First lines of code', text: 'Started with HTML, CSS, and JavaScript, building small sites to see how the web worked.' },
+  { year: '2021', title: 'Intern at DevEngine', text: 'Joined as a Flutter intern while still studying Computer Science, and went on to build 8 client apps from brief to release.' },
+  { year: '2023', title: 'Promoted, graduated, HNGx finalist', text: 'Promoted at DevEngine, finished my B.Sc. with Second Class Upper honours, and made the final 44 of HNGx from 12,000+ mobile developers.' },
+  { year: '2023', title: 'Lead Mobile Engineer at Memscribe', text: 'Led Flutter development of Memberpod, and took on remote work for teams in Ontario and Texas.' },
+  { year: '2024', title: 'ALX Software Engineering', text: 'Completed a 12-month program in C, Unix, data structures, and object-oriented design, with a front-end specialization.' },
+  { year: '2025', title: 'Sole frontend engineer, then founder', text: 'Owned the Neospend client for Android and iOS, joined OneFlare to build Platera, and founded Tradefaire.' },
+  { year: '2026', title: 'Top 5%, and work beyond mobile', text: 'Certified top 5% by RocketDevs, and shipped an indoor AR navigation web app in TypeScript and Three.js.' },
+];
+
+// Grouped skills for the technical toolkit on the info page. Mirrors the CV.
+window.PORTFOLIO_SKILLS = [
+  { group: 'Mobile', items: ['Flutter', 'Dart', 'Kotlin', 'Android and iOS native bridges'] },
+  { group: 'Web', items: ['JavaScript', 'TypeScript', 'React', 'Vite', 'Flutter Web', 'PWAs'] },
+  { group: 'Architecture', items: ['Clean Architecture', 'MVVM', 'Riverpod', 'Provider'] },
+  { group: 'Backend and data', items: ['Supabase', 'Firebase', 'REST', 'Socket.IO', 'SQLite', 'Hive', 'Isar'] },
+  { group: 'Payments', items: ['Paystack', 'RevenueCat', 'StoreKit', 'Android in-app billing', 'Plaid'] },
+  { group: 'AR and maps', items: ['8th Wall', 'Three.js', 'MediaPipe', 'Mappedin JS', 'Google Maps'] },
+  { group: 'Delivery', items: ['Unit, widget, and integration tests', 'GitHub Actions CI/CD', 'Play Console', 'App Store Connect'] },
+];
