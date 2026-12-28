@@ -407,3 +407,39 @@ h2.text-body-info-emphasis {
     word-break: normal;
   }
 }
+
+/* Simple contact block */
+.contact-simple {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.contact-simple .contact-email {
+  font-size: clamp(22px, 3vw, 32px);
+}
+
+.contact-inline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+}
+
+.contact-inline a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: #f2f2f2cc;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s var(--ease-out);
+}
+
+.contact-inline a:hover {
+  color: var(--on-background);
+}
