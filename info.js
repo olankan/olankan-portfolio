@@ -172,10 +172,47 @@
     });
   }
 
+  // "Write to me" opens a Gmail draft: the Gmail app on phones where it is
+  // installed, otherwise Gmail on the web.
+  function setupWriteToMe() {
+    const link = document.getElementById("writeToMe");
+    if (!link) return;
+    link.addEventListener("click", function (event) {
+      const ua = navigator.userAgent || "";
+      const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      const isAndroid = /Android/i.test(ua);
+      if (!isIOS && !isAndroid) return; // desktop: Gmail web compose in a new tab
+
+      const to = encodeURIComponent(link.dataset.email);
+      const subject = encodeURIComponent(link.dataset.subject);
+      const web = link.href;
+      event.preventDefault();
+
+      if (isAndroid) {
+        window.location.href =
+          "intent://co?to=" + to + "&subject=" + subject +
+          "#Intent;scheme=googlegmail;package=com.google.android.gm;S.browser_fallback_url=" +
+          encodeURIComponent(web) + ";end";
+        return;
+      }
+
+      // iOS: try the Gmail app, fall back to Gmail on the web if it doesn't open.
+      let left = false;
+      const onHide = function () { left = true; };
+      document.addEventListener("visibilitychange", onHide, { once: true });
+      window.location.href = "googlegmail:///co?to=" + to + "&subject=" + subject;
+      window.setTimeout(function () {
+        document.removeEventListener("visibilitychange", onHide);
+        if (!left && !document.hidden) window.location.href = web;
+      }, 1200);
+    });
+  }
+
   applyInfoLayout();
   renderExperience();
   renderRoles();
   renderSkills();
   setupCopyEmail();
+  setupWriteToMe();
   window.addEventListener("resize", applyInfoLayout);
 })();
