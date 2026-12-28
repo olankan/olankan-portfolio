@@ -218,12 +218,30 @@
         <div class="contact-regular">
           <h2 class="text-projectpage-subheading info">Got a problem worth solving? Let's talk.</h2>
           <p class="text-projectpage-body info">Open to senior mobile and product roles, remote, full-time or contract.</p>
-        <div class="contact-simple">
-          <a class="contact-email" href="mailto:olankanodeyemi2205@gmail.com?subject=Hello%20Olankan">olankanodeyemi2205@gmail.com</a>
-          <div class="about-actions">
-            <a class="about-btn is-primary" id="writeToMe" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=olankanodeyemi2205@gmail.com&amp;su=Hello%20Olankan" target="_blank" rel="noopener" data-email="olankanodeyemi2205@gmail.com" data-subject="Hello Olankan">Write to me</a>
+        <form class="contact-form" name="contact" method="POST" action="/info.html?sent=1#contact" data-netlify="true" netlify-honeypot="bot-field" id="contactForm">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="contact-hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <div class="contact-row">
+            <label class="contact-field">
+              <span class="contact-label">Name</span>
+              <input type="text" name="name" id="cf-name" autocomplete="name" required>
+            </label>
+            <label class="contact-field">
+              <span class="contact-label">Email</span>
+              <input type="email" name="email" id="cf-email" autocomplete="email" required>
+            </label>
           </div>
-        </div>
+          <label class="contact-field">
+            <span class="contact-label">Message</span>
+            <textarea name="message" id="cf-message" rows="5" required></textarea>
+          </label>
+          <div class="contact-submit">
+            <button class="about-btn is-primary" type="submit" id="cf-submit">Send message</button>
+            <span class="contact-status" id="cf-status" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+        <p class="text-projectpage-body info contact-alt">Prefer email? <a class="info-cv-link" href="mailto:olankanodeyemi2205@gmail.com?subject=Hello%20Olankan">olankanodeyemi2205@gmail.com</a></p>
+
         <div class="info-hero-ending-wrapper contact-signoff">
           <p class="text-body-info-emphasis">Thanks for stopping by.</p>
           <img class="info-signature" src="assets/images/signature.png" alt="Olankan signature">

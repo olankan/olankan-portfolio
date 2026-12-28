@@ -208,11 +208,41 @@
     });
   }
 
+  // Contact form: Netlify Forms. Sends in the background and shows a note,
+  // and falls back to a normal form post if that fails.
+  function setupContactForm() {
+    const form = document.getElementById("contactForm");
+    if (!form) return;
+    const status = document.getElementById("cf-status");
+    const button = document.getElementById("cf-submit");
+    if (/[?&]sent=1/.test(window.location.search) && status) {
+      status.textContent = "Thanks, your message is on its way. I'll get back to you soon.";
+    }
+    form.addEventListener("submit", function (event) {
+      if (!window.fetch || !window.URLSearchParams) return;
+      event.preventDefault();
+      button.disabled = true;
+      status.textContent = "Sending…";
+      const body = new URLSearchParams(new FormData(form)).toString();
+      fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body })
+        .then(function (res) {
+          if (!res.ok) throw new Error(String(res.status));
+          form.reset();
+          status.textContent = "Thanks, your message is on its way. I'll get back to you soon.";
+        })
+        .catch(function () {
+          status.textContent = "That didn't send. Please email me instead.";
+        })
+        .then(function () { button.disabled = false; });
+    });
+  }
+
   applyInfoLayout();
   renderExperience();
   renderRoles();
   renderSkills();
   setupCopyEmail();
   setupWriteToMe();
+  setupContactForm();
   window.addEventListener("resize", applyInfoLayout);
 })();
