@@ -443,3 +443,28 @@ h2.text-body-info-emphasis {
 .contact-inline a:hover {
   color: var(--on-background);
 }
+
+/* Contact as a regular section, like Experience */
+.contact-regular {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-regular .contact-simple {
+  gap: 20px;
+  margin-top: 8px;
+}
+
+.contact-regular .contact-simple .contact-email {
+  font-size: clamp(18px, 2.2vw, 24px);
+}
+
+.contact-regular .contact-signoff {
+  margin-top: 32px;
+}
+
+[id="contact"] {
+  scroll-margin-top: 120px;
+}
