@@ -392,3 +392,18 @@ h2.text-body-info-emphasis {
   margin-top: 0;
 }
 
+
+/* Signature: the image is light strokes, so keep it light on the dark page */
+.contact-signoff .info-signature {
+  filter: none;
+  mix-blend-mode: screen;
+  margin: 0;
+}
+
+@media screen and (max-width: 767px) {
+  .contact-email {
+    font-size: clamp(16px, 4.8vw, 20px);
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+}
