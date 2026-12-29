@@ -3368,3 +3368,16 @@ body.project-themed .project-dot.is-active {
     transition: none;
   }
 }
+
+/* Narrower windows: the cards have no fixed height, so give the enlarged phones room
+   by pushing them down; the card grows with them and the subtitle stays clear. */
+@media (hover: hover) and (pointer: fine) and (min-width: 600px) and (max-width: 1279px) {
+  .project-card-phones .project-phone {
+    transition: transform 0.7s var(--ease-expo), filter 0.7s var(--ease-out), margin-top 0.7s var(--ease-expo);
+  }
+
+  .project-card:hover .project-card-phones .project-phone,
+  .project-card:focus-visible .project-card-phones .project-phone {
+    margin-top: calc(min(58px, 11.7%) + 12px);
+  }
+}
