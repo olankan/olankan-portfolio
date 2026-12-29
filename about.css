@@ -493,3 +493,13 @@ h2.text-body-info-emphasis {
 .contact-channels .about-btn {
   gap: 8px;
 }
+
+/* Contact row, laid out like an Experience row */
+#contact .contact-channels {
+  margin-top: 20px;
+}
+
+.page-info .info-hero-ending-wrapper .info-signature {
+  filter: none;
+  mix-blend-mode: screen;
+}

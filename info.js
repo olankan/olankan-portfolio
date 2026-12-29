@@ -133,14 +133,20 @@
     root.innerHTML = items
       .map(function (r) {
         return (
-          '<li class="about-role">' +
-            '<div class="about-role-head">' +
-              '<h3 class="about-card-title">' + esc(r.company) + "</h3>" +
-              '<span class="about-role-dates">' + esc(r.dates) + "</span>" +
+          '<div class="double-column-block info-experiences">' +
+            '<div class="content-leading">' +
+              '<h3 class="text-projectpage-heading info-experience">' + esc(r.company) + "</h3>" +
             "</div>" +
-            '<span class="about-role-title">' + esc(r.role) + "</span>" +
-            "<p>" + esc(r.line) + "</p>" +
-          "</li>"
+            '<div class="content-trailing">' +
+              '<div class="experience-block">' +
+                '<div class="experience-title-date">' +
+                  '<div class="text-projectpage-subheading info">' + esc(r.role) + "</div>" +
+                  '<div class="text-info-meta">' + esc(r.dates) + "</div>" +
+                "</div>" +
+                '<p class="text-projectpage-body info">' + esc(r.line) + "</p>" +
+              "</div>" +
+            "</div>" +
+          "</div>"
         );
       })
       .join("");
