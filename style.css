@@ -3348,3 +3348,23 @@ body.project-themed .project-dot.is-active {
     height: 798px;
   }
 }
+
+/* Project pages: the screenshot under the pointer grows */
+.project-shots-grid .project-phone {
+  transform-origin: 50% 100%;
+  transition: transform 0.5s var(--ease-expo), filter 0.5s var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) and (min-width: 900px) {
+  .project-shots-grid .project-phone:hover {
+    z-index: 5;
+    transform: scale(1.12);
+    filter: drop-shadow(0 40px 56px rgba(0, 0, 0, 0.65));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-shots-grid .project-phone {
+    transition: none;
+  }
+}
