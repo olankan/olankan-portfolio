@@ -3329,3 +3329,22 @@ body.project-themed .project-dot.is-active {
     background: radial-gradient(circle, var(--project-accent) 3px, transparent 3.5px);
   }
 }
+
+/* Work cards: grow the card on hover so the enlarged phones never cover the subtitle */
+@media (hover: hover) and (pointer: fine) and (min-width: 1280px) {
+  .project-card {
+    transition: border 0.4s var(--ease-out), height 0.7s var(--ease-expo);
+  }
+
+  .project-card:hover,
+  .project-card:focus-visible {
+    height: 712px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (min-width: 1440px) {
+  .project-card:hover,
+  .project-card:focus-visible {
+    height: 798px;
+  }
+}
