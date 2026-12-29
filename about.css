@@ -482,3 +482,14 @@ h2.text-body-info-emphasis {
 .contact-channels .about-btn.is-primary .icon-external {
   color: var(--background);
 }
+
+.contact-app-icon {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  margin-right: 4px;
+}
+
+.contact-channels .about-btn {
+  gap: 8px;
+}
